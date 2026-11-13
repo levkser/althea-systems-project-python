@@ -1,0 +1,64 @@
+﻿produit_id,nom,categorie,prix_catalogue_eur,stock_actuel,actif
+P001,Tensiometre electronique Standard,Diagnostic,202.94,74,Oui
+P002,Tensiometre electronique Pro,Diagnostic,115.47,105,Oui
+P003,Oxymetre de pouls Standard,Diagnostic,102.78,91,Oui
+P004,Oxymetre de pouls Pro,Diagnostic,103.51,25,Oui
+P005,Thermometre infrarouge Standard,Diagnostic,193.80,106,Oui
+P006,Thermometre infrarouge Pro,Diagnostic,96.18,24,Oui
+P007,ECG portable Standard,Diagnostic,164.32,27,Oui
+P008,ECG portable Pro,Diagnostic,66.49,14,Oui
+P009,Stethoscope electronique Standard,Diagnostic,181.59,60,Non
+P010,Stethoscope electronique Pro,Diagnostic,308.86,18,Oui
+P011,Spirometre Standard,,64.68,13,Oui
+P012,Spirometre Pro,Diagnostic,215.06,65,Oui
+P013,Otoscope Standard,Diagnostic,239.51,55,Oui
+P014,Otoscope Pro,Diagnostic,186.80,11,Oui
+P015,Dermatoscope Standard,Diagnostic,-39.90,99,Non
+P016,Dermatoscope Pro,Diagnostic,314.69,67,Oui
+P017,Table examen Standard,Mobilier,231.91,9,Oui
+P018,Table examen Pro,Mobilier,559.46,24,Non
+P019,Tabouret medical Standard,Mobilier,246.22,28,Oui
+P020,   Tabouret medical Pro   ,Mobilier,762.88,80,Non
+P021,Marchepied Standard,Mobilier,625.32,97,Non
+P022,Marchepied Pro,Mobilier,283.63,75,Oui
+P023,Gueridon inox Standard,Mobilier,497.55,93,Oui
+P024,Gueridon inox Pro,Mobilier,495.29,3,Oui
+P025,Paravent medical Standard,Mobilier,317.78,-5,Oui
+P026,Paravent medical Pro,Mobilier,1033.85,85,Oui
+P027,Fauteuil de prelevement Standard,Mobilier,219.06,39,Oui
+P028,Fauteuil de prelevement Pro,Mobilier,1148.14,15,Non
+P029,Gants nitrile boite Standard,Consommables,22.24,75,Non
+P030,Gants nitrile boite Pro,Consommables,15.00,64,Oui
+P031,Masques medicaux boite Standard,Consommables,26.29,35,Oui
+P032,Masques medicaux boite Pro,Consommables,38.32,43,Oui
+P033,Compresses steriles Standard,Consommables,39.32,40,Oui
+P034,Compresses steriles Pro,Consommables,46.32,88,Oui
+P035,Draps examen rouleau Standard,Consommables,40.92,62,Oui
+P036,Draps examen rouleau Pro,Consommables,49.77,32,Oui
+P037,Seringues usage unique Standard,Consommables,50.55,107,Oui
+P038,Seringues usage unique Pro,Consommables,58.40,45,Oui
+P039,Gel hydroalcoolique Standard,Consommables,44.17,45,Oui
+P040,Gel hydroalcoolique Pro,Consommables,40.63,59,Oui
+P041,Pinces medicales Standard,Instrumentation,103.07,82,Oui
+P042,Pinces medicales Pro,Instrumentation,51.81,81,Oui
+P043,Ciseaux chirurgicaux Standard,Instrumentation,176.82,58,Oui
+P044,Ciseaux chirurgicaux Pro,Instrumentation,97.30,68,Oui
+P045,Lampe examen Standard,Instrumentation,112.22,106,Oui
+P046,Lampe examen Pro,Instrumentation,202.43,108,Oui
+P047,Plateau sterilisation Standard,Instrumentation,100.08,109,Oui
+P048,Plateau sterilisation Pro,Instrumentation,74.49,31,Oui
+P049,Speculum reutilisable Standard,Instrumentation,146.01,77,Oui
+P050,Speculum reutilisable Pro,Instrumentation,159.01,11,Oui
+P051,Set de soins Standard,Instrumentation,85.53,7,Oui
+P052,Set de soins Pro,Instrumentation,218.60,77,Oui
+P053,Defibrillateur formation Standard,Urgence,90.53,34,Oui
+P054,Defibrillateur formation Pro,Urgence,302.68,68,Oui
+P055,Sac urgence Standard,Urgence,327.80,2,Oui
+P056,Sac urgence Pro,Urgence,358.56,25,Oui
+P057,Masque ventilation Standard,Urgence,467.05,12,Oui
+P058,Masque ventilation Pro,Urgence,349.77,101,Oui
+P059,Trousse premiers secours Standard,Urgence,241.81,54,Oui
+P060,Trousse premiers secours Pro,Urgence,561.97,49,Oui
+P061,Mannequin RCP Standard,Urgence,469.33,103,Non
+P062,Mannequin RCP Pro,Urgence,160.38,81,Oui
+P006,Thermometre infrarouge Pro,Diagnostic,96.18,24,Oui

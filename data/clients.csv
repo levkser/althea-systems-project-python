@@ -1,0 +1,202 @@
+﻿client_id,type_client,pays,region,ville,date_inscription
+C001,Professionnel liberal,France,Auvergne-Rhone-Alpes,Lyon,2024-05-09
+C002,Clinique,France,Ile-de-France,Paris,2024-07-01
+C003,Professionnel liberal,Belgique,Wallonie,Liege,2025-05-04
+C004,Clinique,France,Occitanie,Toulouse,2025-02-08
+C005,Cabinet medical,France,Pays de la Loire,Nantes,2025-09-02
+C006,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2025-07-15
+C007,Centre de sante,Belgique,Wallonie,Liege,2025-02-02
+C008,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2026-02-24
+C009,Professionnel liberal,France,Ile-de-France,Paris,2025-06-03
+C010,Cabinet medical,Belgique,Wallonie,Liege,2024-07-08
+C011,Cabinet medical,Suisse,Geneve,Geneve,2024-03-18
+C012,Professionnel liberal,Belgique,Wallonie,Liege,2024-02-10
+C013,Centre de sante,Belgique,Wallonie,Liege,2025-07-23
+C014,Clinique,Belgique,Wallonie,Liege,2024-06-15
+C015,Clinique,Belgique,Bruxelles,Bruxelles,2024-09-14
+C016,Centre de sante,Suisse,Geneve,Geneve,2025-06-15
+C017,Clinique,France,Pays de la Loire,Nantes,2026-02-10
+C018,Cabinet medical,France,Ile-de-France,Paris,2025-07-18
+C019,Clinique,Belgique,Bruxelles,Bruxelles,2024-09-04
+C020,Centre de sante,France,Pays de la Loire,Nantes,2024-10-18
+C021,Clinique,France,Pays de la Loire,Nantes,2025-11-03
+C022,Centre de sante,France,Ile-de-France,Paris,2025-12-06
+C023,Centre de sante,Belgique,Bruxelles,Bruxelles,2025-03-14
+C024,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-11-11
+C025,Clinique,France,Occitanie,Toulouse,2025-02-01
+C026,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2024-02-02
+C027,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2025-08-25
+C028,Professionnel liberal,France,Pays de la Loire,Nantes,2024-12-27
+C029,Clinique,France,Occitanie, paris ,2025-12-05
+C030,Centre de sante,Suisse,Geneve,Geneve,2024-12-12
+C031,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-09-13
+C032,Cabinet medical,France,Occitanie,Toulouse,2025-08-06
+C033,Clinique,Belgique,Bruxelles,Bruxelles,2024-05-03
+C034,Professionnel liberal,Belgique,Wallonie,Liege,2026-02-10
+C035,Cabinet medical,France,Occitanie,Toulouse,2024-10-25
+C036,Clinique,Suisse,Geneve,Geneve,2024-05-02
+C037,Clinique,France,,Nantes,2024-01-05
+C038,Professionnel liberal,France,Occitanie,Toulouse,2024-10-02
+C039,Clinique,France,Ile-de-France,Paris,2024-04-27
+C040,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2024-05-28
+C041,Cabinet medical,France,Ile-de-France,Paris,2024-12-20
+C042,Clinique,Suisse,Geneve,Geneve,2024-04-15
+C043,Clinique,France,Pays de la Loire,Nantes,2026-02-04
+C044,Centre de sante,Belgique,Bruxelles,Bruxelles,2025-07-25
+C045,Professionnel liberal,France,Auvergne-Rhone-Alpes,Lyon,2026-01-26
+C046,Clinique,France,Ile-de-France,Paris,2024-04-19
+C047,Clinique,Belgique,Wallonie,Liege,2024-02-11
+C048,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2024-11-02
+C049,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2024-12-28
+C050,Cabinet medical,France,Pays de la Loire,Nantes,2024-12-06
+C051,Clinique,Suisse,Geneve,Geneve,2025-05-04
+C052,Cabinet medical,France,Ile-de-France,Paris,2024-12-24
+C053,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2025-11-10
+C054,Clinique,France,Pays de la Loire,Nantes,2024-09-09
+C055,Clinique,Belgique,Wallonie,Liege,2026-01-01
+C056,Cabinet medical,France,Ile-de-France,Paris,2024-08-22
+C057,Clinique,Belgique,Bruxelles,Bruxelles,2024-08-03
+C058,Clinique,France,Ile-de-France,Paris,2025-06-10
+C059,Centre de sante,France,Ile-de-France,Paris,2025-02-11
+C060,Cabinet medical,France,Ile-de-France,Paris,2024-12-09
+C061,Centre de sante,Suisse,Geneve,Geneve,2024-05-03
+C062,Cabinet medical,Belgique,Wallonie,Liege,2024-08-24
+C063,Professionnel liberal,France,Occitanie,Toulouse,2026-02-05
+C064,Cabinet medical,France,Ile-de-France,Paris,2025-10-14
+C065,Cabinet medical,Belgique,Wallonie,Liege,2024-11-19
+C066,Professionnel liberal,France,Pays de la Loire,Nantes,2024-12-27
+C067,Centre de sante,Belgique,Wallonie,Liege,2024-10-11
+C068,Centre de sante,Suisse,Geneve,Geneve,2024-10-20
+C069,Professionnel liberal,Suisse,Geneve,Geneve,2025-09-17
+C070,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2025-07-08
+C071,Centre de sante,France,Pays de la Loire,Nantes,2025-01-22
+C072,Clinique,Suisse,Geneve,Geneve,2025-05-07
+C073,Cabinet medical,France,Ile-de-France,Paris,2024-01-01
+C074,Centre de sante,Suisse,Geneve,Geneve,2024-03-11
+C075,Clinique,Belgique,Wallonie,Liege,2026-02-25
+C076,Centre de sante,Suisse,Geneve,Geneve,2024-05-02
+C077,Cabinet medical,France,Ile-de-France,Paris,2025-04-27
+C078,Clinique,France,Ile-de-France,Paris,2026-01-18
+C079,Cabinet medical,France,Pays de la Loire,Nantes,2025-08-06
+C080,Centre de sante,Belgique,Wallonie,Liege,2025-01-15
+C081,Cabinet medical,France,Pays de la Loire,Nantes,2025-10-03
+C082,Centre de sante,Suisse,Geneve,Geneve,2025-08-25
+C083,Professionnel liberal,Suisse,Geneve,Geneve,2024-05-26
+C084,Professionnel liberal,Suisse,Geneve,Geneve,2024-07-01
+C085,Clinique,France,Occitanie,Toulouse,2026-01-08
+C086,Centre de sante,Belgique,Wallonie,Liege,2024-04-28
+C087,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2024-06-06
+C088,Centre de sante,Belgique,Wallonie,Liege,2024-02-29
+C089,Cabinet medical,France,Occitanie,Toulouse,2024-11-10
+C090,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2024-06-20
+C091,Cabinet medical,France,Ile-de-France,Paris,2024-09-10
+C092,Professionnel liberal,France,Pays de la Loire,Nantes,2024-04-04
+C093,Centre de sante,France,Ile-de-France,Paris,2024-08-06
+C094,Clinique,France,Occitanie,Toulouse,2025-09-15
+C095,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2024-07-11
+C096,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2025-07-30
+C097,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-07-09
+C098,Cabinet medical,France,Pays de la Loire,Nantes,2024-02-23
+C099,Professionnel liberal,Belgique,Wallonie,Liege,2026-01-30
+C100,Clinique,Suisse,Geneve,Geneve,2024-05-21
+C101,Centre de sante,France,Occitanie,Toulouse,2025-10-05
+C102,Clinique,France,Pays de la Loire,Nantes,2024-12-11
+C103,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2025-07-10
+C104,Professionnel liberal,France,Ile-de-France,Paris,2024-09-23
+C105,Professionnel liberal,France,Auvergne-Rhone-Alpes,Lyon,2025-04-13
+C106,Centre de sante,Belgique,Wallonie,Liege,2025-10-06
+C107,Professionnel liberal,Belgique,Wallonie,Liege,2024-05-20
+C108,Centre de sante,France,Pays de la Loire,Nantes,2025-05-14
+C109,Clinique,France,Ile-de-France,Paris,2025-05-06
+C110,Professionnel liberal,France,Pays de la Loire,Nantes,2024-11-21
+C111,Centre de sante,France,Pays de la Loire,Nantes,2024-12-12
+C112,Centre de sante,France,Ile-de-France,Paris,2025-07-30
+C113,Centre de sante,Belgique,Bruxelles,Bruxelles,2025-09-14
+C114,Professionnel liberal,France,Auvergne-Rhone-Alpes,Lyon,2025-01-31
+C115,Cabinet medical,France,Ile-de-France,Paris,2024-03-30
+C116,Professionnel liberal,France,Ile-de-France,Paris,2024-11-26
+C117,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-10-01
+C118,Centre de sante,France,Ile-de-France,Paris,2024-04-24
+C119,Centre de sante,Suisse,Geneve,Geneve,2024-11-10
+C120,Cabinet medical,Belgique,Bruxelles,Bruxelles,2025-08-04
+C121,Clinique,Belgique,Wallonie,Liege,2024-10-10
+C122,Centre de sante,Suisse,Geneve,Geneve,2024-09-08
+C123,Clinique,France,Occitanie,Toulouse,2025-02-03
+C124,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2024-06-12
+C125,Cabinet medical,Suisse,Geneve,Geneve,2026-01-15
+C126,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-05-12
+C127,Clinique,Suisse,Geneve,Geneve,2025-10-26
+C128,Centre de sante,Belgique,Bruxelles,Bruxelles,2025-11-22
+C129,Clinique,France,Pays de la Loire,Nantes,2025-02-18
+C130,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2024-09-04
+C131,Professionnel liberal,Suisse,Geneve,Geneve,2025-05-17
+C132,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2024-06-21
+C133,Clinique,Belgique,Bruxelles,Bruxelles,2025-02-08
+C134,Cabinet medical,France,Occitanie,Toulouse,2026-02-22
+C135,Centre de sante,France,Occitanie,Toulouse,2025-05-30
+C136,Professionnel liberal,France,Occitanie,Toulouse,2025-06-15
+C137,Professionnel liberal,France,Occitanie,Toulouse,2026-03-06
+C138,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2025-04-01
+C139,Centre de sante,France,Ile-de-France,Paris,2025-10-20
+C140,Clinique,France,Ile-de-France,Paris,2024-03-13
+C141,Centre de sante,France,Occitanie,Toulouse,2025-07-07
+C142,Professionnel liberal,France,Pays de la Loire,Nantes,2024-02-09
+C143,Clinique,Suisse,Geneve,Geneve,2024-12-25
+C144,Clinique,France,Pays de la Loire,Nantes,2025-07-06
+C145,Centre de sante,Suisse,Geneve,Geneve,2025-12-16
+C146,Professionnel liberal,France,Pays de la Loire,Nantes,2026-03-09
+C147,Professionnel liberal,Belgique,Bruxelles,Bruxelles,2024-05-18
+C148,Centre de sante,Belgique,Wallonie,Liege,2025-02-21
+C149,Centre de sante,Suisse,Geneve,Geneve,2024-10-22
+C150,Centre de sante,Belgique,Wallonie,Liege,2024-06-17
+C151,Centre de sante,Belgique,Bruxelles,Bruxelles,2025-12-01
+C152,Clinique,Suisse,Geneve,Geneve,2025-10-25
+C153,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2026-02-26
+C154,Clinique,Suisse,Geneve,Geneve,2025-08-04
+C155,Clinique,France,Occitanie,Toulouse,2024-05-04
+C156,Centre de sante,France,Ile-de-France,Paris,2024-06-14
+C157,Cabinet medical,France,Occitanie,Toulouse,2024-04-08
+C158,Professionnel liberal,Suisse,Geneve,Geneve,2025-10-01
+C159,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2025-10-20
+C160,Cabinet medical,Belgique,Bruxelles,Bruxelles,2024-01-11
+C161,Cabinet medical,Belgique,Wallonie,Liege,2025-01-02
+C162,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2024-09-04
+C163,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2024-07-27
+C164,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2026-02-16
+C165,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2025-12-23
+C166,Cabinet medical,Belgique,Wallonie,Liege,2026-01-27
+C167,Clinique,France,Ile-de-France,Paris,2024-10-29
+C168,Cabinet medical,Suisse,Geneve,Geneve,2025-08-10
+C169,Centre de sante,Suisse,Geneve,Geneve,2024-03-14
+C170,Cabinet medical,Belgique,Bruxelles,Bruxelles,2025-01-31
+C171,Clinique,France,Ile-de-France,Paris,2024-04-04
+C172,Cabinet medical,France,Pays de la Loire,Nantes,2024-07-17
+C173,Clinique,France,Ile-de-France,Paris,2026-01-02
+C174,Cabinet medical,France,Occitanie,Toulouse,2024-02-14
+C175,Centre de sante,France,Occitanie,Toulouse,2026-02-07
+C176,Clinique,Suisse,Geneve,Geneve,2025-12-14
+C177,Clinique,Suisse,Geneve,Geneve,2025-08-26
+C178,Cabinet medical,France,Occitanie,Toulouse,2024-08-20
+C179,Cabinet medical,Belgique,Wallonie,Liege,2025-04-06
+C180,Professionnel liberal,France,Occitanie,Toulouse,2025-01-21
+C181,Clinique,France,Ile-de-France,Paris,2024-09-24
+C182,Cabinet medical,France,Occitanie,Toulouse,2024-05-30
+C183,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2025-04-10
+C184,Cabinet medical,France,Pays de la Loire,Nantes,2024-08-16
+C185,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2024-09-12
+C186,Cabinet medical,France,Auvergne-Rhone-Alpes,Lyon,2025-08-17
+C187,Cabinet medical,Suisse,Geneve,Geneve,2024-12-25
+C188,Professionnel liberal,France,Pays de la Loire,Nantes,2025-03-04
+C189,Centre de sante,Suisse,Geneve,Geneve,2024-08-29
+C190,Cabinet medical,Belgique,Bruxelles,Bruxelles,2024-02-13
+C191,Professionnel liberal,France,Occitanie,Toulouse,2024-09-02
+C192,Clinique,France,Auvergne-Rhone-Alpes,Lyon,2026-03-08
+C193,Centre de sante,Belgique,Bruxelles,Bruxelles,2024-07-17
+C194,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2026-02-27
+C195,Centre de sante,France,Auvergne-Rhone-Alpes,Lyon,2024-05-16
+C196,Professionnel liberal,France,Auvergne-Rhone-Alpes,Lyon,2026-02-02
+C197,Professionnel liberal,Belgique,Wallonie,Liege,2024-06-18
+C198,Professionnel liberal,France,Ile-de-France,Paris,2024-05-19
+C199,Professionnel liberal,France,Ile-de-France,Paris,2024-01-02
+C200,Centre de sante,France,Pays de la Loire,Nantes,2024-07-20
+C019,Clinique,Belgique,Bruxelles,Bruxelles,2024-09-04
