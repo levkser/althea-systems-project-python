@@ -2,7 +2,7 @@
 
 Projet réalisé dans le cadre du module **Python Data (Pandas & NumPy)** — Bachelor CPI 3, Ingétis (Année universitaire 2026-2027).
 
-**Auteures :** Kseniia Lvova, [Имя и Фамилия напарницы]  
+**Auteures :** Yden Ztein Noel KOUMBA ENDAMA, Kseniia LVOVA 
 **Date de remise :** 28 novembre 2026  
 **Soutenance :** 30 novembre 2026  
 
