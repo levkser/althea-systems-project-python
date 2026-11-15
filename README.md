@@ -1,6 +1,6 @@
 # Projet Fil Rouge — Althea Systems : Analyse et fiabilisation des données commerciales
 
-Projet réalisé dans le cadre du module **Python Data (Pandas & NumPy)** — Bachelor CPI 3, Ingétis (Année universitaire 2026-2027).
+Projet réalisé dans le cadre du module **Python Data (Pandas & NumPy)** — Bachelor DATA 3, Ingétis (Année universitaire 2026-2027).
 
 **Auteures :** Yden Ztein Noel KOUMBA ENDAMA, Kseniia LVOVA 
 **Date de remise :** 28 novembre 2026  
