@@ -1,0 +1,10 @@
+id_categorie,nom_categorie,description,ordre_affichage
+1,Diagnostic et examen,Appareils de diagnostic et d'examen clinique pour la consultation courante.,1
+2,Imagerie et échographie,"Échographie portable, sondes et accessoires d'imagerie pour cabinets.",2
+3,Mobilier médical,"Tables d'examen, fauteuils et mobilier de cabinet.",3
+4,Stérilisation et hygiène,"Stérilisation, désinfection et gestion des déchets de soins.",4
+5,Instrumentation chirurgicale et dentaire,Instruments réutilisables pour actes chirurgicaux et dentaires.,5
+6,Consommables à usage unique,"Gants, masques, draps d'examen et petit consommable de soins.",6
+7,Monitoring et surveillance,"Surveillance des constantes, défibrillation et exploration fonctionnelle.",7
+8,Rééducation et petit matériel,"Orthèses, électrostimulation et matériel de rééducation.",8
+9,Informatique médicale et connectivité,Matériel informatique et connectivité pour le cabinet.,9
